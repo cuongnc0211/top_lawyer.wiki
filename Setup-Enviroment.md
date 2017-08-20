@@ -1,13 +1,13 @@
 I. Tạo DB trên MySQL:
 `mysql -u root -p`
-nhập password máy tính
+ nhập password máy tính
 `CREATE DATABASE top_lawyer_development;`
-quit bằng ctrl + C
+ quit bằng ctrl + C
 
 II. cài biến môi trường
 `bundle install`
 
-thêm vào file cònig/application.yml
+ thêm vào file cònig/application.yml
 
 DATABASE_NAME: top_lawyer_development
 DATABASE_USERNAME: root
